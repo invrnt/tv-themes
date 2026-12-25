@@ -1,0 +1,16 @@
+{
+  "runtime": {
+    "status": "candidate",
+    "source": {
+      "repository": "https://github.com/Razdva122/clean-your-tv-lg-webos",
+      "commit": "a754da3a6d295ccd5f462cb7906b5c566f0a5f08",
+      "dirty": false
+    },
+    "manifestSha256": "15c00e5e0d73d12e9f4e7919c4f34cd5b2c9636886f58b9ec443e42727ee198a"
+  },
+  "report": {
+    "themeApiVersion": 1,
+    "ruleCount": 23,
+    "manifestSha256": "13d7cc1c60a45a5e99437ff1f07b518e85700c4a5d0353bd45a39e4b727ee5ea"
+  }
+}
