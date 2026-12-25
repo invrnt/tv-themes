@@ -1,6 +1,8 @@
 /* Minimal: pure black, large cards without a dock band, quiet header. */
-.ctv-home { background-color: #000000; color: #ffffff; }
-.ctv-ambient { background-image: linear-gradient(180deg, #0c0c0e 0%, #000000 70%); }
+/* The page itself carries the soft top light; the app-colour glow above it stays clear, so
+   nothing flickers when the focus moves. */
+.ctv-home { background-color: #000000; background-image: linear-gradient(180deg, #0c0c0e 0%, #000000 70%); color: #ffffff; }
+.ctv-ambient { background-image: linear-gradient(180deg, transparent 0%, transparent 100%); }
 
 /* Header: no greeting, clock and date stay as in Classic. */
 .ctv-greeting { color: transparent; }
@@ -10,8 +12,9 @@
 /* Dock: no band behind the favourite apps. */
 .ctv-dock { background-color: transparent; border-style: none; }
 
-/* Cards: rounder, soft depth; the focused one lifts with a light halo. */
-.ctv-card { border-radius: 28px; border-style: none; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6); }
+/* Cards: rounder, soft depth; the focused one lifts with a light halo. The faint edge keeps
+   black app tiles visible on the black page. */
+.ctv-card { border-radius: 28px; border-style: none; box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.08), 0 12px 32px rgba(0, 0, 0, 0.6); }
 .ctv-card.is-focused { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7), 0 0 36px 4px rgba(255, 255, 255, 0.18); }
 .ctv-focus { border-radius: 32px; background-color: transparent; background-image: linear-gradient(180deg, transparent 0%, transparent 100%); box-shadow: 0 0 0 transparent; }
 
@@ -29,3 +32,9 @@
 .ctv-inputs { background-color: #0e0e10; }
 .ctv-input-row { color: #ffffff; background-color: transparent; }
 .ctv-input-row.is-focused { color: #000000; background-color: #ffffff; }
+
+/* Optional weather, in the same monochrome language. */
+.ctv-weather { color: #eeeeef; background-color: transparent; border-width: 0px; border-radius: 0px; text-shadow: 0px 0px 0px transparent; }
+.ctv-weather-secondary { color: #acacb5; }
+.ctv-weather-bar { background-color: #eeeeef; border-radius: 0px; }
+.ctv-weather-track { border-radius: 0px; }

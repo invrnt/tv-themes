@@ -8,18 +8,30 @@
     "name": "invrnt",
     "url": "https://github.com/invrnt"
   },
-  "themeVersion": "1.0.1",
+  "themeVersion": "1.1.0",
   "layout": {
     "preset": "dock-grid",
     "columns": 4,
     "spacingScale": 1,
     "textScale": 1,
-    "focusScale": 1.1
+    "focusScale": 1.1,
+    "motion": "classic",
+    "weather": {
+      "formats": [
+        "text",
+        "current",
+        "details",
+        "forecast"
+      ],
+      "scale": 1,
+      "padding": 0,
+      "icons": "monochrome"
+    }
   },
   "defaults": {
     "wallpaperAssetId": null,
     "dim": 0,
-    "accent": "#ffffff"
+    "accent": "#000000"
   },
   "assets": [
     {
